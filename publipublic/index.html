@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="فرصتي - منصة عربية للبحث عن الوظائف والتقديم إليها ونشر فرص العمل.">
+<title>فرصتي | بوابتك إلى فرصة عمل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">ف</span><span>فُرصتي<small>بوابتك إلى فرصة أفضل</small></span></a>
+<nav><a href="#jobs">استكشف الوظائف</a><a href="#how">كيف تعمل المنصة؟</a></nav>
+<div class="head-actions"><button class="btn btn-light" id="openPost">انشر وظيفة</button><button class="btn btn-primary" id="openAdmin">لوحة الإدارة</button></div>
+<button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow"><i></i> فرص جديدة تبدأ من هنا</span>
+<h1>خطوتك القادمة<br><em>تبدأ بفرصة.</em></h1><p>اكتشف وظائف تناسب طموحك، وقدّم طلبك بسهولة. أو انشر فرصتك لتصل إلى الأشخاص المناسبين.</p>
+<div class="hero-actions"><a class="btn btn-primary btn-large" href="#jobs">اكتشف الوظائف <b>←</b></a><button class="btn btn-outline btn-large" id="heroPost">أبحث عن موظف</button></div>
+<div class="hero-proof"><div class="avatars"><span>م</span><span>ع</span><span>س</span></div><span>مساحة واحدة تجمع الباحثين عن عمل وأصحاب الأعمال</span></div></div>
+<div class="hero-art"><div class="art-glow"></div><div class="floating-card fc-top"><span class="mini-icon">✦</span><div><b>فرصة جديدة بانتظارك</b><small>ابدأ البحث اليوم</small></div></div>
+<div class="resume-card"><div class="resume-head"><span class="resume-avatar">أ</span><span class="status-dot"></span></div><div class="resume-lines"><i></i><i></i><i></i></div><div class="resume-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="resume-foot"><b>ملفك المهني</b><span>جاهز للخطوة التالية</span></div></div>
+<div class="floating-card fc-bottom"><span class="check-icon">✓</span><div><b>تقديم سهل وسريع</b><small>سيرتك الذاتية في مكان واحد</small></div></div><div class="decor decor-one"></div><div class="decor decor-two"></div></div></section>
+<section class="search-wrap"><div class="search-title"><div><span class="eyebrow">ابحث بذكاء</span><h2>اعثر على وظيفتك القادمة</h2></div><span class="search-note">استخدم الكلمات المفتاحية أو حدّد المجال والموقع</span></div>
+<form id="searchForm" class="searchbar"><label class="search-field"><span>⌕</span><input id="q" placeholder="المسمى الوظيفي أو اسم الشركة"></label><label class="search-field"><span>▦</span><select id="category"><option value="">كل التخصصات</option><option>محاسبة ومالية</option><option>تصميم وإبداع</option><option>تقنية المعلومات</option><option>مبيعات وتسويق</option><option>إدارة وموارد بشرية</option></select></label><label class="search-field"><span>⌖</span><select id="location"><option value="">كل المدن</option><option>صنعاء</option><option>تعز</option><option>إب</option><option>عدن</option><option>عن بُعد</option></select></label><button class="btn btn-primary search-btn">ابحث عن وظيفة <b>←</b></button></form></section>
+<section class="jobs-section" id="jobs"><div class="section-heading"><div><span class="eyebrow">اختيارات مميزة</span><h2>أحدث الفرص الوظيفية</h2><p>فرص مهنية جديدة أُضيفت إلى المنصة.</p></div><span class="results-count" id="resultCount">جارٍ تحميل الوظائف...</span></div>
+<div class="chips"><button class="chip active" data-type="">الكل</button><button class="chip" data-type="دوام كامل">دوام كامل</button><button class="chip" data-type="دوام جزئي">دوام جزئي</button><button class="chip" data-type="عن بُعد">عن بُعد</button><button class="chip" data-type="دوام ميداني">دوام ميداني</button></div>
+<div class="jobs-grid" id="jobsGrid"><div class="loading">جارٍ تحميل الفرص...</div></div><div class="empty hidden" id="empty">لا توجد وظائف مطابقة. جرّب تغيير كلمات البحث أو التخصص.</div></section>
+<section class="how" id="how"><div class="how-intro"><span class="eyebrow">بكل بساطة</span><h2>فرصتك أقرب<br>مما تتخيل.</h2><p>صممنا تجربة واضحة تساعدك على الوصول إلى هدفك دون تعقيد.</p></div><div class="steps"><article><span>01</span><div class="step-icon">⌕</div><h3>ابحث واكتشف</h3><p>تصفح الوظائف واستخدم التصفية للوصول إلى الفرصة المناسبة.</p></article><article><span>02</span><div class="step-icon">↗</div><h3>قدّم طلبك</h3><p>أدخل بياناتك وأرفق سيرتك الذاتية بخطوات بسيطة.</p></article><article><span>03</span><div class="step-icon">✦</div><h3>ابدأ مسيرتك</h3><p>تابع فرصك المهنية واستعد لخطوتك الجديدة.</p></article></div></section>
+<section class="employer"><div><span class="eyebrow">لأصحاب الأعمال</span><h2>فريقك القادم<br>قد يكون هنا.</h2><p>انشر إعلانك الوظيفي واجعل فرصتك مرئية للباحثين عن عمل.</p><button class="btn btn-white" id="bottomPost">انشر وظيفة الآن ←</button></div><div class="employer-symbol"><div class="symbol-ring">ف</div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div></section>
+</main><footer><a class="brand" href="#"><span class="brand-mark">ف</span><span>فُرصتي<small>بوابتك إلى فرصة أفضل</small></span></a><span>© 2026 فرصتي. جميع الحقوق محفوظة.</span><a href="mailto:info@example.com">تواصل معنا</a></footer>
+<div class="modal-backdrop hidden" id="modal"><section class="modal" role="dialog" aria-modal="true"><button class="close" id="closeModal">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast"></div><script src="/app.js"></script></body></html>
